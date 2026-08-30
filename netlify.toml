@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/welcome"
+  to = "/.netlify/functions/welcome"
+  status = 200
